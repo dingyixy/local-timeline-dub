@@ -1,0 +1,9 @@
+{
+  "asr_python": "runtime/asr/python.exe",
+  "tts_python": "runtime/tts/python.exe",
+  "asr_model": "models/SenseVoiceSmall",
+  "translation_model": "models/zh-en",
+  "tts_model": "models/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+  "tts_source": "runtime/faster-qwen3-tts",
+  "ffmpeg": "runtime/ffmpeg/bin/ffmpeg.exe"
+}
